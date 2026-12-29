@@ -1,0 +1,2 @@
+# Place gallery photographs (JPG, JPEG, PNG, WebP) in this folder.
+# Then update src/data/gallery.ts with the filename and set isUploaded: true.
